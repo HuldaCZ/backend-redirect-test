@@ -1,0 +1,8 @@
+{
+  "name": "backend-redirect-test",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}

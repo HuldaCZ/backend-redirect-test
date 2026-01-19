@@ -1,0 +1,143 @@
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f2f5;
+  font-family: 'Roboto', arial, sans-serif;
+}
+
+.google-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card-google {
+  background: white;
+  padding: 48px 40px 36px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px; /* Google card width */
+  text-align: center;
+  color: #202124;
+}
+
+h2 {
+  font-family: 'Google Sans', 'Roboto', arial, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.3333;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  letter-spacing: 0.1px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+  margin-top: 8px;
+}
+
+.account-list {
+  text-align: left;
+}
+
+.account-item {
+  width: 100%;
+  background: white;
+  border: 1px solid #dadce0;
+  border-bottom: none;
+  padding: 12px 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.2s;
+  text-align: left;
+}
+
+form:first-of-type .account-item {
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+form:last-of-type .account-item {
+    border-bottom: 1px solid #dadce0;
+    border-bottom-left-radius: 4px; /* Only if it's the very last visual element */
+}
+
+/* Adjusting for the 'Use another account' fake item */
+form:last-of-type .account-item {
+    border-bottom: none;
+    border-radius: 0;
+}
+.use-another {
+    border-bottom: 1px solid #dadce0;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.account-item:hover {
+  background-color: #f7f8f8;
+}
+
+.account-item:focus {
+    outline: none;
+    background-color: #e8f0fe;
+}
+
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.avatarIcon {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5f6368;
+    font-size: 10px;
+}
+
+.account-info {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.name {
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.25px;
+  color: #3c4043;
+}
+
+.email {
+  font-size: 12px;
+  color: #5f6368;
+  letter-spacing: 0.2px;
+}
+
+button.account-item {
+    font-family: inherit;
+    appearance: none;
+    margin: 0;
+}
